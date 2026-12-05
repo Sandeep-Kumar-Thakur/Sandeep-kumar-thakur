@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta content="#080b12" name="theme-color"/>
+<meta content="Sandeep Kumar — Senior Flutter Developer, Mobile Architect and Product Owner. Cross-platform engineering, technical leadership and selected product work." name="description"/>
+<meta property="og:type" content="website"/><meta property="og:title" content="Sandeep Kumar — Flutter Developer & Mobile Architect"/><meta property="og:description" content="Cross-platform engineering, technical leadership and product architecture."/><meta property="og:image" content="assets/images/sandeep-profile.png"/><meta name="twitter:card" content="summary_large_image"/><meta name="author" content="Sandeep Kumar"/>
+<title>Sandeep Kumar — Senior Flutter Developer &amp; Mobile Architect</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Crect width=%2264%22 height=%2264%22 rx=%2214%22 fill=%22%23080b12%22/%3E%3Ctext x=%2232%22 y=%2243%22 text-anchor=%22middle%22 font-family=%22Arial%22 font-size=%2231%22 font-weight=%22800%22 fill=%22%23c5f467%22%3ESK%3C/text%3E%3C/svg%3E"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<style>
+:root{--bg:#080b12;--surface:#101722;--surface2:#131e2c;--text:#f3f6fa;--muted:#929eae;--line:#253141;--lime:#c5f467;--cyan:#75dfd0;--max:1160px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.7 Manrope,sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;background:radial-gradient(ellipse at 78% 8%,#c5f46712,transparent 30%),radial-gradient(ellipse at 10% 40%,#75dfd010,transparent 34%)}
+a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}
+nav{height:76px;position:sticky;top:0;z-index:20;background:#080b12dd;backdrop-filter:blur(18px);border-bottom:1px solid #ffffff12}
+.nav{height:100%;display:flex;align-items:center;justify-content:space-between}.logo{font-weight:800;font-size:1.2rem;letter-spacing:-.07em}.logo b{color:var(--lime)}
+.links{display:flex;gap:26px;color:var(--muted);font-size:.82rem}.links a:hover{color:var(--lime)}
+.pill{border:1px solid #c5f46765;color:var(--lime);border-radius:99px;padding:9px 15px;font-size:.78rem;font-weight:700}
+.hero{padding:105px 0 76px;display:grid;grid-template-columns:1.2fr .8fr;gap:55px;align-items:center;min-height:620px}
+.avail{display:inline-flex;align-items:center;gap:9px;color:var(--lime);font:11px "DM Mono";letter-spacing:.1em;text-transform:uppercase;border:1px solid #c5f46740;background:#c5f4670b;padding:8px 12px;border-radius:99px}
+.pulse{width:7px;height:7px;background:var(--lime);border-radius:50%;box-shadow:0 0 0 5px #c5f46720;animation:pulse 1.8s infinite}
+h1{font-size:clamp(3.5rem,7vw,6.5rem);line-height:.98;letter-spacing:-.085em;margin:25px 0 20px}h1 span{color:var(--lime)}
+.lead{font-size:1.05rem;color:#aab4c1;max-width:670px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-flex;align-items:center;gap:9px;border:1px solid var(--line);border-radius:8px;padding:12px 17px;font-size:.82rem;font-weight:800;transition:.25s}
+.btn.main{background:var(--lime);color:#11170a;border-color:var(--lime)}.btn:hover{transform:translateY(-3px);border-color:var(--lime)}
+.quick{display:flex;gap:23px;flex-wrap:wrap;margin-top:38px;color:var(--muted);font:11px "DM Mono";text-transform:uppercase;letter-spacing:.06em}
+.quick span:before{content:"↗";color:var(--lime);margin-right:7px}
+.hero-art{height:390px;position:relative;display:grid;place-items:center}
+.frame{width:285px;height:340px;border:1px solid #c5f46755;border-radius:145px 145px 24px 24px;position:relative;overflow:hidden;background:linear-gradient(155deg,#c5f46718,#75dfd008 65%,#ffffff04);display:flex;align-items:center;justify-content:center}
+.frame:before{content:"";position:absolute;inset:14px;border:1px solid #ffffff18;border-radius:140px 140px 17px 17px}
+.monogram{font-size:6rem;font-weight:800;letter-spacing:-.12em;color:var(--lime);text-shadow:0 0 65px #c5f46735}
+.orbit{position:absolute;width:370px;height:370px;border:1px dashed #c5f4674c;border-radius:50%;animation:spin 35s linear infinite}
+.orbit:after{content:"";position:absolute;width:12px;height:12px;background:var(--lime);border-radius:50%;top:45px;right:55px;box-shadow:0 0 22px var(--lime)}
+.float{position:absolute;background:#121b27;border:1px solid var(--line);padding:12px 15px;border-radius:9px;box-shadow:0 14px 40px #0008;font-size:.78rem;animation:float 5s ease-in-out infinite}
+.float b{display:block}.float small{color:var(--muted)}.f1{top:35px;right:-4px}.f2{bottom:30px;left:-5px;animation-delay:-2s}
+.section{padding:82px 0;border-top:1px solid #ffffff0d}.eyebrow{color:var(--lime);font:11px "DM Mono";letter-spacing:.14em;text-transform:uppercase}
+.heading{font-size:clamp(2rem,4vw,3.25rem);letter-spacing:-.07em;line-height:1.1;margin:10px 0 0}.intro{color:var(--muted);max-width:530px;margin:0}
+.head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:34px}
+.ticker{overflow:hidden;border-block:1px solid #ffffff12;background:#0c111a;padding:16px 0}
+.ticker-track{display:flex;width:max-content;animation:marquee 38s linear infinite}.ticker:hover .ticker-track{animation-play-state:paused}
+.ticker span{font:12px "DM Mono";color:#b7c2cf;padding:0 27px;white-space:nowrap}.ticker span:after{content:"✳";color:var(--lime);margin-left:52px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.stat,.panel{background:linear-gradient(145deg,#131d2a,#0e141e);border:1px solid var(--line);border-radius:12px}
+.stat{padding:22px}.stat strong{display:block;font-size:2.45rem;letter-spacing:-.08em}.stat strong i{font-style:normal;color:var(--lime)}.stat small{color:var(--muted)}
+.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:15px;margin-top:15px}.panel{padding:25px}.panel h3{margin:0 0 10px;font-size:1rem}.panel p{margin:0;color:var(--muted);font-size:.9rem}
+.skills{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.skill{padding:23px}.skill h3{margin:0 0 16px;font-size:1rem}.tags{display:flex;gap:8px;flex-wrap:wrap}.tag{border:1px solid #ffffff18;background:#ffffff06;border-radius:5px;padding:6px 10px;color:#c5cfda;font-size:.73rem}
+.bars{display:grid;gap:13px}.barline{display:grid;grid-template-columns:135px 1fr 36px;gap:12px;align-items:center;font-size:.78rem;color:#cbd3dc}.track{height:5px;background:#263140;border-radius:9px;overflow:hidden}.track i{display:block;height:100%;background:var(--lime);border-radius:9px;transform:scaleX(0);transform-origin:left;transition:transform 1.2s ease}.visible .track i{transform:scaleX(1)}
+.timeline{border-left:1px solid #c5f46755;margin-left:8px;padding-left:30px}.job{position:relative;padding:0 0 34px}.job:before{content:"";position:absolute;left:-36px;top:7px;width:11px;height:11px;background:var(--lime);border-radius:50%;box-shadow:0 0 0 5px #c5f4671c}.job h3{margin:0;font-size:1.08rem}.job .date{color:var(--lime);font:11px "DM Mono";margin:5px 0 10px}.job ul{margin:0;padding-left:18px;color:var(--muted);font-size:.88rem}.job li{margin:5px 0}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}.filter{background:transparent;color:var(--muted);border:1px solid var(--line);border-radius:99px;padding:7px 13px;font:11px Manrope;cursor:pointer}.filter.active,.filter:hover{color:#111;background:var(--lime);border-color:var(--lime)}
+.projects{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.project{padding:24px;min-height:245px;display:flex;flex-direction:column;transition:.25s}.project:hover{transform:translateY(-5px);border-color:#c5f46775}.project.hide{display:none}.project-top{display:flex;justify-content:space-between;gap:10px;color:var(--lime);font:10px "DM Mono";letter-spacing:.08em}.project h3{font-size:1.25rem;margin:19px 0 8px;letter-spacing:-.04em}.project p{font-size:.85rem;color:var(--muted);margin:0 0 15px}.project .tags{margin-top:auto}.project a{color:var(--lime);font-size:.78rem;font-weight:800;margin-top:17px}
+.opensource{display:grid;grid-template-columns:1fr 1fr;gap:14px}.package{padding:24px;display:flex;flex-direction:column}.package-head{display:flex;align-items:center;gap:13px}.pkg-icon{width:46px;height:46px;display:grid;place-items:center;border-radius:10px;background:#c5f46716;color:var(--lime);font-size:1.3rem}.package h3{margin:0;font-size:1.05rem}.package p{color:var(--muted);font-size:.85rem}.package .tags{margin-top:auto}.package a{color:var(--lime);font-size:.8rem;font-weight:800;margin-top:17px}
+.education{display:grid;grid-template-columns:1fr 1fr;gap:14px}.edu{padding:22px}.edu h3{margin:0;font-size:.95rem}.edu p{color:var(--muted);font-size:.82rem;margin:6px 0 0}
+.contact{border:1px solid #c5f46748;background:linear-gradient(120deg,#c5f46712,#75dfd00b);border-radius:16px;text-align:center;padding:62px 25px}.contact h2{font-size:clamp(2rem,4vw,3.5rem);letter-spacing:-.07em;line-height:1.1;max-width:720px;margin:12px auto}.contact p{color:var(--muted);max-width:560px;margin:15px auto 25px}.contact .actions{justify-content:center}
+footer{border-top:1px solid #ffffff12;padding:25px 0;color:var(--muted);font-size:.75rem}footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.reveal{opacity:0;transform:translateY(20px);transition:.7s}.reveal.visible{opacity:1;transform:none}
+@keyframes pulse{50%{box-shadow:0 0 0 9px #c5f46708}}@keyframes spin{to{transform:rotate(360deg)}}@keyframes float{50%{transform:translateY(-12px)}}@keyframes marquee{to{transform:translateX(-50%)}}
+
+/* More deliberate spacing and a context-aware custom cursor */
+:root { --section-space: 104px; --content-gap: 22px; }
+.section { padding-top: var(--section-space); padding-bottom: var(--section-space); }
+.head { margin-bottom: 44px; }
+.stats { gap: 18px; }
+.stat { padding: 27px; }
+.about-grid, .skills, .projects, .opensource, .education { gap: 18px; }
+.panel { padding: 28px; }
+.project { min-height: 285px; padding: 29px; }
+.project h3 { margin-top: 23px; }
+.project p { line-height: 1.8; }
+.skill { padding: 27px; }
+.timeline { padding-left: 36px; }
+.job { padding-bottom: 43px; }
+.job:before { left: -42px; }
+.contact { padding: 78px 30px; }
+.ticker { margin-top: 4px; }
+#cursor-dot, #cursor-ring {
+  position: fixed; left: 0; top: 0; pointer-events: none; z-index: 1000;
+  opacity: 0; transform: translate(-50%, -50%); border-radius: 50%;
+  transition: opacity .2s ease, width .22s ease, height .22s ease,
+              background .22s ease, border-color .22s ease, border-radius .22s ease;
+}
+#cursor-dot { width: 7px; height: 7px; background: var(--lime); }
+#cursor-ring { width: 34px; height: 34px; border: 1px solid #c5f4679c; }
+body.cursor-ready #cursor-dot, body.cursor-ready #cursor-ring { opacity: 1; }
+body.cursor-hover #cursor-dot { width: 4px; height: 4px; }
+body.cursor-hover #cursor-ring { width: 58px; height: 58px; background: #c5f46716; border-color: var(--lime); }
+body.cursor-card #cursor-dot { width: 0; height: 0; }
+body.cursor-card #cursor-ring { width: 72px; height: 72px; border: 1px solid #c5f467; background: #c5f46712; }
+body.cursor-card #cursor-ring:after {
+  content: "VIEW"; position: absolute; inset: 0; display: grid; place-items: center;
+  color: var(--lime); font: 9px "DM Mono"; letter-spacing: .1em;
+}
+body.cursor-text #cursor-ring { width: 3px; height: 34px; border-radius: 2px; background: var(--lime); border: 0; }
+body.cursor-cta #cursor-ring { width: 68px; height: 68px; border: 1px solid #080b12; background: var(--lime); mix-blend-mode: screen; }
+body.cursor-cta #cursor-dot { background: #080b12; }
+@media (pointer: fine) {
+  body, a, button { cursor: none; }
+}
+@media (pointer: coarse), (prefers-reduced-motion: reduce) {
+  #cursor-dot, #cursor-ring { display: none !important; }
+  body, a, button { cursor: auto; }
+}
+@media(max-width:800px) {
+  :root { --section-space: 78px; }
+  .head { margin-bottom: 30px; }
+}
+@media(max-width:560px) {
+  :root { --section-space: 64px; }
+  .stats { gap: 11px; }
+  .stat { padding: 19px; }
+  .about-grid, .skills, .projects, .opensource, .education { gap: 12px; }
+  .panel, .project, .skill { padding: 22px; }
+  .project { min-height: 0; }
+  .job { padding-bottom: 32px; }
+  .contact { padding: 54px 18px; }
+}
+
+@media(max-width:800px){.links{display:none}.hero{grid-template-columns:1fr;padding:75px 0 55px}.hero-art{height:350px}.head{display:block}.intro{margin-top:14px}.stats{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.wrap{width:calc(100% - 32px)}.hero{padding-top:62px}h1{font-size:3.6rem}.hero-art{height:310px}.frame{width:230px;height:280px}.orbit{width:300px;height:300px}.monogram{font-size:5rem}.f1{right:-3px}.f2{left:-3px}.section{padding:60px 0}.about-grid,.skills,.projects,.opensource,.education{grid-template-columns:1fr}.barline{grid-template-columns:112px 1fr 30px}.stat{padding:17px}.stat strong{font-size:2rem}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important;transition:none!important}.reveal{opacity:1;transform:none}}
+
+/* Subtle magnetic interaction */
+@media (pointer:fine) and (prefers-reduced-motion:no-preference) {
+  .btn, .pill, .project, .package { will-change: transform; }
+  .btn, .pill { transition: transform .22s ease, box-shadow .22s ease, background .22s ease; }
+  .btn.magnetic-active, .pill.magnetic-active {
+    box-shadow: 0 12px 32px #c5f46722;
+  }
+  .project.magnetic-active, .package.magnetic-active {
+    border-color: #c5f46780;
+    box-shadow: 0 18px 50px #0005;
+  }
+}
+
+
+.reveal-child { opacity:0; transform:translateY(18px); transition:opacity .65s ease, transform .65s ease; }
+.reveal-child.in-view { opacity:1; transform:translateY(0); }
+
+
+.preloader { position:fixed; inset:0; z-index:2000; display:grid; place-content:center; justify-items:center; gap:18px; background:#080b12; transition:opacity .55s ease, visibility .55s ease; }
+.preloader.done { opacity:0; visibility:hidden; }
+.preloader-mark { font-size:3.2rem; line-height:1; font-weight:800; letter-spacing:-.1em; color:#f3f6fa; }
+.preloader-mark span { color:var(--lime); }
+.preloader-track { width:150px; height:2px; overflow:hidden; background:#263140; }
+.preloader-track i { display:block; height:100%; width:35%; background:var(--lime); animation:loadline 1.1s ease-in-out infinite alternate; }
+.preloader-caption { color:var(--muted); font:9px "DM Mono"; letter-spacing:.2em; }
+@keyframes loadline { from { transform:translateX(-5%); } to { transform:translateX(195%); } }
+@media(prefers-reduced-motion:reduce) { .preloader-track i { animation:none; width:100%; } }
+
+
+/* Featured flagship project spotlight */
+.featured-project{
+  position:relative;overflow:hidden;display:grid;grid-template-columns:1.05fr .95fr;
+  gap:34px;padding:clamp(26px,4vw,48px);border:1px solid #c5f46775;border-radius:16px;
+  background:radial-gradient(ellipse at 88% 10%,#c5f46718,transparent 38%),
+             linear-gradient(135deg,#152131,#0d141e 72%);
+  box-shadow:0 22px 70px #0005;
+}
+.featured-project:after{content:"";position:absolute;width:260px;height:260px;border:1px solid #c5f46720;border-radius:50%;right:-110px;bottom:-150px;box-shadow:0 0 0 24px #c5f46708,0 0 0 50px #c5f46705;pointer-events:none}
+.featured-copy{position:relative;z-index:1}
+.featured-label{display:inline-flex;align-items:center;gap:8px;border:1px solid #c5f46755;background:#c5f46712;color:var(--lime);border-radius:99px;padding:7px 11px;font:10px "DM Mono";letter-spacing:.1em;text-transform:uppercase}
+.featured-copy h3{font-size:clamp(1.8rem,3.5vw,2.8rem);line-height:1.08;letter-spacing:-.065em;margin:20px 0 13px}
+.featured-copy p{color:#b3bfcd;max-width:610px;font-size:.91rem;line-height:1.85}
+.featured-actions{display:flex;gap:11px;flex-wrap:wrap;margin-top:23px}
+.featured-metrics{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;align-content:center;position:relative;z-index:1}
+.feature-metric{padding:19px;border:1px solid #ffffff18;background:#ffffff08;border-radius:10px;min-height:112px}
+.feature-metric strong{display:block;color:var(--lime);font-size:1.8rem;letter-spacing:-.07em;line-height:1.2}
+.feature-metric span{display:block;color:#aeb9c7;font-size:.75rem;margin-top:8px}
+.feature-capabilities{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.feature-capabilities .tag{border-color:#c5f46725;background:#c5f46709}
+.project.featured-mini{border-color:#c5f46780;background:linear-gradient(145deg,#172538,#101722)}
+.project.featured-mini .project-top{color:var(--lime)}
+@media(max-width:760px){.featured-project{grid-template-columns:1fr;gap:24px}.featured-metrics{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:430px){.featured-metrics{grid-template-columns:1fr 1fr}.feature-metric{padding:14px;min-height:100px}.feature-metric strong{font-size:1.5rem}}
+
+
+.profile-frame{isolation:isolate}
+.profile-frame:before{z-index:2;pointer-events:none}
+.profile-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 35%;border-radius:inherit;z-index:1;transition:transform .65s cubic-bezier(.2,.7,.2,1),filter .5s}
+.profile-frame:hover .profile-photo{transform:scale(1.055);filter:saturate(1.06)}
+.profile-fallback{position:relative;z-index:1}
+
+
+/* Local app artwork and expanded project directory */
+.project-art.logo-art{
+  min-height:142px; justify-content:flex-start; gap:20px;
+  background:radial-gradient(circle at 80% 20%,#c5f46714,transparent 32%),linear-gradient(120deg,#182536,#101722);
+}
+.project-logo{
+  width:82px;height:82px;flex:0 0 82px;object-fit:cover;border-radius:18px;
+  background:#fff;box-shadow:0 12px 34px #0006;border:1px solid #ffffff25;
+}
+.project-logo.contain{object-fit:contain;padding:5px}
+.project-logo-copy{display:flex;flex-direction:column;gap:4px}
+.project-logo-copy strong{font-size:.88rem;letter-spacing:-.02em}
+.project-logo-copy small{font:10px "DM Mono";color:#aab7c6;letter-spacing:.04em}
+.project-art .letter-logo{
+  width:82px;height:82px;flex:0 0 82px;display:grid;place-items:center;border-radius:18px;
+  border:1px solid #c5f46755;background:linear-gradient(145deg,#c5f4671d,#75dfd010);
+  color:var(--lime);font-size:1.75rem;font-weight:800;letter-spacing:-.08em;
+}
+.project .project-role{font-size:.75rem;color:#d3dbe5;margin:12px 0 0}
+.project .project-role b{color:var(--lime);font-weight:700;margin-right:5px}
+.project .store-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:17px}
+.project .store-actions .btn{font-size:.72rem;padding:9px 12px;margin:0}
+.project .store-actions .btn:not(.main){color:#dce4ed}
+.project .project-top{font-size:9px}
+.project .project-top span:last-child{text-align:right}
+.project .tags{margin-top:14px}
+.project .project-links{display:flex;gap:12px;flex-wrap:wrap;margin-top:15px}
+.project .project-links a{margin:0}
+.project[hidden]{display:none!important}
+.project-section-note{color:var(--muted);font-size:.82rem;line-height:1.8;margin:-12px 0 25px}
+.project-subhead{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:44px 0 18px;padding-top:22px;border-top:1px solid #ffffff12}
+.project-subhead h3{margin:0;font-size:1.1rem;letter-spacing:-.04em}
+.project-subhead span{font:10px "DM Mono";color:var(--lime);letter-spacing:.08em}
+.project-count{font:10px "DM Mono";color:var(--muted)}
+.recognition{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:18px;padding:13px 16px;width:fit-content;max-width:100%;border:1px solid #c5f46755;border-radius:9px;background:linear-gradient(110deg,#c5f46713,#75dfd008)}
+.recognition-icon{width:34px;height:34px;flex:0 0 34px;display:grid;place-items:center;border-radius:8px;background:#c5f46718;color:var(--lime);font-size:1.1rem}
+.recognition strong{display:block;color:var(--text);font-size:.82rem}
+.recognition small{display:block;color:var(--muted);font-size:.72rem;margin-top:2px}
+@media(max-width:560px){.project-art.logo-art{min-height:118px;margin:-22px -22px 18px;padding:17px 22px}.project-logo,.project-art .letter-logo{width:68px;height:68px;flex-basis:68px;border-radius:14px}.project-subhead{align-items:flex-start;flex-direction:column}}
+
+
+.project-downloads{
+  display:inline-flex;align-items:baseline;gap:7px;width:max-content;
+  margin:0 0 12px;padding:6px 10px;border:1px solid #c5f46755;
+  border-radius:6px;background:linear-gradient(100deg,#c5f46716,#75dfd008);
+}
+.project-downloads strong{font-size:1rem;line-height:1;color:var(--lime);letter-spacing:-.035em}
+.project-downloads span{font:9px "DM Mono";letter-spacing:.08em;color:#aeb9c7;text-transform:uppercase}
+
+
+/* Curated five-project showcase */
+.showcase-intro{display:flex;align-items:center;gap:18px;padding:18px 20px;margin:-8px 0 26px;border:1px solid #ffffff14;background:linear-gradient(100deg,#c5f4670c,#75dfd008);border-radius:10px}
+.showcase-intro-mark{font-size:1.25rem;font-weight:800;letter-spacing:-.09em;color:#f3f6fa;flex:0 0 auto}
+.showcase-intro-mark span{color:var(--lime)}
+.showcase-intro p{font-size:.78rem;line-height:1.7;color:var(--muted);margin:0;max-width:650px}
+.showcase-total{margin-left:auto;white-space:nowrap;color:var(--lime);font:9px "DM Mono";letter-spacing:.1em}
+.showcase-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.showcase-card{overflow:hidden;min-width:0;border:1px solid var(--line);border-radius:13px;background:linear-gradient(145deg,#131d2a,#0d141e);transition:transform .3s,border-color .3s,box-shadow .3s}
+.showcase-card:hover{transform:translateY(-6px);border-color:#c5f46775;box-shadow:0 22px 55px #0006}
+.showcase-card:first-child{grid-column:1/-1;display:grid;grid-template-columns:1.05fr .95fr}
+.showcase-visual{height:250px;position:relative;overflow:hidden;display:grid;place-items:center;background:#111a27}
+.showcase-card:first-child .showcase-visual{height:100%;min-height:370px}
+.showcase-index{position:absolute;top:17px;right:18px;color:#dce4ed88;font:10px "DM Mono";letter-spacing:.08em}
+.showcase-content{padding:25px 27px 28px}
+.showcase-card:first-child .showcase-content{padding:36px;display:flex;flex-direction:column;justify-content:center}
+.showcase-meta{display:flex;justify-content:space-between;gap:10px;color:var(--muted);font:9px "DM Mono";letter-spacing:.08em}
+.showcase-meta span:first-child{color:var(--lime)}
+.showcase-content h3{font-size:clamp(1.3rem,2.4vw,1.85rem);line-height:1.15;letter-spacing:-.055em;margin:16px 0 10px}
+.showcase-content p{font-size:.82rem;line-height:1.85;color:#aab5c4;margin:0}
+.showcase-role{display:flex;flex-direction:column;gap:5px;margin-top:17px}
+.showcase-role span{font:9px "DM Mono";color:var(--lime);letter-spacing:.1em}
+.showcase-role strong{font-size:.76rem;font-weight:600;color:#d8e0e9}
+.showcase-tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:17px}
+.showcase-tags span{font:9px "DM Mono";padding:6px 9px;border:1px solid #ffffff17;border-radius:5px;color:#c2ccd8;background:#ffffff05}
+.showcase-content .store-actions{margin-top:20px}
+.showcase-content .store-actions .btn{font-size:.7rem;padding:9px 11px}
+.project-downloads{margin:0 0 10px}
+.school{background:radial-gradient(ellipse at 70% 25%,#2b8fba4a,transparent 45%),linear-gradient(135deg,#12344a,#101827)}
+.school-logo,.malla-logo,.perked-logo{position:relative;z-index:1;display:flex;align-items:center;gap:16px}
+.school-logo img,.malla-logo img,.perked-logo img{width:100px;height:100px;object-fit:cover;border-radius:22px;box-shadow:0 18px 40px #0006}
+.school-logo div,.malla-type,.perked-type{display:flex;flex-direction:column}
+.school-logo b{font:10px "DM Mono";letter-spacing:.2em;color:#c5f467}
+.school-logo strong{font-size:1.65rem;letter-spacing:-.07em}
+.school-logo small,.malla-type small,.perked-type small{font:9px "DM Mono";color:#aab9c7;letter-spacing:.09em;margin-top:7px}
+.school-orbit{position:absolute;width:280px;height:280px;border:1px solid #75dfd044;border-radius:50%;box-shadow:0 0 0 22px #75dfd00a,0 0 0 50px #75dfd006;right:-80px;bottom:-170px}
+.malla{background:radial-gradient(circle at 30% 25%,#1b788c66,transparent 42%),linear-gradient(140deg,#112a38,#101722)}
+.malla-logo img{border-radius:20px}
+.malla-type b{font-size:2.2rem;letter-spacing:.16em;color:#f1f7fa}
+.malla-rings{position:absolute;width:270px;height:270px;border:1px solid #75dfd044;border-radius:50%;right:-110px;top:-120px;box-shadow:0 0 0 25px #75dfd00b,0 0 0 55px #75dfd007}
+.perked{background:radial-gradient(circle at 80% 20%,#c5f46720,transparent 40%),linear-gradient(135deg,#332a23,#171923)}
+.perked-logo img{border-radius:20px}
+.perked-type b{font-size:1.7rem;letter-spacing:-.06em;color:#fff0d9}
+.perked-beans{position:absolute;right:14%;bottom:13%;display:flex;gap:9px;transform:rotate(-25deg);opacity:.45}
+.perked-beans i{width:16px;height:27px;border:1px solid #d9b98c;border-radius:50%}
+.activity{background:radial-gradient(circle at 75% 25%,#c5f46716,transparent 40%),linear-gradient(135deg,#172b29,#111923)}
+.activity-ui{position:relative;z-index:1;width:min(78%,370px);padding:19px 20px;border:1px solid #c5f4674a;border-radius:12px;background:#0a1216e8;box-shadow:0 25px 55px #0008;transform:rotate(-3deg)}
+.activity-top{display:flex;justify-content:space-between;font:8px "DM Mono";color:#aebbc7;letter-spacing:.08em}
+.activity-top i{font-style:normal;color:var(--lime)}
+.activity-score{display:flex;flex-direction:column;margin:20px 0 15px}
+.activity-score strong{font-size:2.4rem;line-height:1;color:#f3f6fa;letter-spacing:-.08em}
+.activity-score strong span{font-size:.9rem;color:#788697;letter-spacing:0}
+.activity-score small{font:8px "DM Mono";color:var(--lime);letter-spacing:.12em;margin-top:7px}
+.activity-bars{height:80px;display:flex;align-items:end;gap:7px;border-bottom:1px solid #ffffff18;padding:0 2px}
+.activity-bars i{flex:1;border-radius:3px 3px 0 0;background:linear-gradient(to top,#75dfd0,#c5f467);opacity:.8}
+.activity-legend{display:flex;justify-content:space-between;margin-top:10px;font:7px "DM Mono";color:#8494a4;letter-spacing:.08em}
+.face{background:radial-gradient(circle at center,#1d4c5b,#111c29 62%,#101722)}
+.face-ui{display:flex;align-items:center;gap:16px;position:relative;z-index:1}
+.face-scan{width:130px;height:155px;border:1px solid #75dfd088;border-radius:55px 55px 24px 24px;position:relative;display:grid;place-items:center;overflow:hidden;background:#75dfd00b}
+.face-outline{width:62px;height:85px;border:2px solid #75dfd0;border-radius:48% 48% 42% 42%;position:relative;opacity:.9}
+.face-outline:before{content:"";position:absolute;width:44px;height:26px;border-top:2px solid #75dfd0;border-radius:50%;top:30px;left:7px}
+.face-outline i,.face-outline b{position:absolute;top:27px;width:5px;height:5px;border-radius:50%;background:#c5f467;left:13px}
+.face-outline b{left:auto;right:13px}
+.face-outline em{position:absolute;bottom:15px;left:25px;width:12px;height:6px;border-bottom:1px solid #75dfd0;border-radius:50%}
+.scan-line{position:absolute;left:0;right:0;top:35%;height:1px;background:#c5f467;box-shadow:0 0 12px #c5f467;animation:scanline 2.4s ease-in-out infinite alternate}
+.scan-corner{position:absolute;width:14px;height:14px;border-color:#c5f467}
+.scan-corner.tl{top:9px;left:9px;border-top:1px solid;border-left:1px solid}
+.scan-corner.tr{top:9px;right:9px;border-top:1px solid;border-right:1px solid}
+.scan-corner.bl{bottom:9px;left:9px;border-bottom:1px solid;border-left:1px solid}
+.scan-corner.br{bottom:9px;right:9px;border-bottom:1px solid;border-right:1px solid}
+.face-result{display:flex;flex-direction:column;gap:6px}
+.face-result i{width:27px;height:27px;display:grid;place-items:center;border-radius:50%;background:#c5f467;color:#10170a;font-style:normal;font-weight:900}
+.face-result span{font:10px "DM Mono";color:#c5f467;letter-spacing:.1em}
+.face-result small{font:8px "DM Mono";color:#aab8c5}
+@keyframes scanline{from{transform:translateY(-35px)}to{transform:translateY(65px)}}
+.showcase-visual .visual-caption{position:absolute;left:18px;bottom:16px;font:8px "DM Mono";color:#c4d0dc;letter-spacing:.1em}
+@media(max-width:760px){.showcase-grid{grid-template-columns:1fr}.showcase-card:first-child{grid-column:auto;display:flex;flex-direction:column}.showcase-card:first-child .showcase-visual{min-height:250px;height:250px}.showcase-card:first-child .showcase-content{padding:25px 27px 28px}.showcase-intro{align-items:flex-start;flex-wrap:wrap}.showcase-total{margin-left:0;width:100%}}
+@media(max-width:480px){.school-logo img,.malla-logo img,.perked-logo img{width:76px;height:76px;border-radius:17px}.school-logo strong{font-size:1.3rem}.malla-type b{font-size:1.7rem}.perked-type b{font-size:1.35rem}.face-ui{gap:10px}.face-scan{width:112px;height:140px}.activity-ui{width:84%}}
+
+
+.menu-toggle{display:none;width:42px;height:42px;border:1px solid var(--line);border-radius:9px;background:#111a25;align-items:center;justify-content:center;flex-direction:column;gap:5px}
+.menu-toggle span{display:block;width:17px;height:1.5px;background:var(--lime);transition:transform .2s,opacity .2s}
+.menu-toggle[aria-expanded="true"] span:first-child{transform:translateY(6.5px) rotate(45deg)}
+.menu-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.menu-toggle[aria-expanded="true"] span:last-child{transform:translateY(-6.5px) rotate(-45deg)}
+.mobile-menu{position:fixed;z-index:19;top:76px;left:0;right:0;padding:14px 22px 22px;background:#0b111bfa;border-bottom:1px solid #ffffff18;box-shadow:0 18px 35px #0008;display:grid;gap:2px}
+.mobile-menu[hidden]{display:none}
+.mobile-menu a{padding:12px 8px;border-bottom:1px solid #ffffff0d;color:#dce4ed;font-size:.9rem}
+.mobile-menu a:hover{color:var(--lime)}
+.case-study{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:18px}
+.case-study>div{padding:12px;border:1px solid #ffffff12;border-radius:7px;background:#ffffff04}
+.case-study small{font:8px "DM Mono";letter-spacing:.1em;color:var(--lime)}
+.case-study p{font-size:.72rem;line-height:1.65;margin-top:5px;color:#aab5c4}
+.impact-chip{display:flex;align-items:center;gap:10px;margin-top:17px;padding:10px 13px;border:1px solid #c5f46755;border-radius:8px;background:#c5f4670b;width:max-content;max-width:100%}
+.impact-chip strong{font-size:1.35rem;color:var(--lime);letter-spacing:-.06em}
+.impact-chip span{font-size:.7rem;color:#c2ccd8;max-width:180px;line-height:1.4}
+.language-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.language-grid .panel{display:flex;flex-direction:column;gap:5px}
+.language-grid strong{font-size:.95rem}
+.language-grid span{font-size:.78rem;color:var(--muted)}
+@media(max-width:800px){.menu-toggle{display:flex}.desktop-cta{display:none}.nav .links{display:none}}
+@media(max-width:600px){.case-study{grid-template-columns:1fr}.language-grid{grid-template-columns:1fr}.menu-toggle{flex:0 0 42px}}
+
+</style>
+</head>
+<body>
+<div aria-label="Loading portfolio" class="preloader" id="preloader">
+<div class="preloader-mark">SK<span>.</span></div>
+<div class="preloader-track"><i></i></div>
+<div class="preloader-caption">LOADING EXPERIENCE</div>
+</div>
+<div aria-hidden="true" id="cursor-dot"></div><div aria-hidden="true" id="cursor-ring"></div>
+<nav><div class="wrap nav"><a class="logo" href="#top">SANDEEP<span style="color:var(--lime)">.</span></a><div class="links"><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#opensource">Open Source</a><a href="#education">Education</a><a href="https://github.com/Sandeep-Kumar-Thakur" target="_blank" rel="noreferrer">GitHub ↗</a></div><a class="pill desktop-cta" href="#contact">Let's talk ↗</a><button class="menu-toggle" id="menu-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span><span></span></button></div></nav>
+<div class="mobile-menu" id="mobile-menu" hidden><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Selected projects</a><a href="#opensource">Open source</a><a href="#education">Education</a><a href="https://github.com/Sandeep-Kumar-Thakur" target="_blank" rel="noreferrer">GitHub ↗</a><a href="#contact">Contact</a></div>
+<main id="top">
+<header class="wrap hero">
+<div><div class="avail"><i class="pulse"></i> Senior Flutter Developer · Mobile Architect</div><h1>Hi, I'm<br/><span>Sandeep Kumar.</span></h1>
+<p class="lead">I build scalable cross-platform applications, native integrations and AI-powered products. From system architecture to production delivery, I enjoy turning complex engineering challenges into useful software.</p>
+<div class="actions"><a class="btn main" href="#projects">Explore my work ↗</a><a class="btn" href="mailto:sandeeptk466@gmail.com">Get in touch ↗</a></div>
+<div class="quick"><span>5+ years experience</span><span>20+ production systems</span><span>Chandigarh, India</span></div></div>
+<div class="hero-art"><div class="orbit"></div><div class="frame profile-frame">
+<img alt="Portrait of Sandeep Kumar" class="profile-photo" loading="eager" onerror="this.style.display='none';this.nextElementSibling.style.display='block';" referrerpolicy="no-referrer" src="assets/images/sandeep-profile.png"/>
+<div class="monogram profile-fallback" style="display:none">SK<span style="color:#f3f6fa">.</span></div>
+</div><div class="float f1"><b>Flutter × 6 platforms</b><small>Mobile · Web · Desktop</small></div><div class="float f2"><b>AI + Native</b><small>Build · Integrate · Ship</small></div></div>
+</header>
+<div class="ticker"><div class="ticker-track" id="ticker"></div></div>
+<section class="wrap section reveal" id="about"><div class="head"><div><div class="eyebrow">01 / About me</div><h2 class="heading">The person behind<br/>the applications.</h2></div><p class="intro">A mobile-focused engineer with full-stack capabilities, product ownership experience and a passion for building reliable software that solves real problems.</p></div>
+<div class="stats"><div class="stat"><strong>5<i>+</i></strong><small>Years of experience</small></div><div class="stat"><strong>20<i>+</i></strong><small>Production systems</small></div><div class="stat"><strong>6</strong><small>Platforms supported</small></div><div class="stat"><strong>1L<i>+</i></strong><small>Web School Manager downloads</small></div></div>
+<div class="about-grid"><article class="panel"><h3>Architecture &amp; engineering</h3><p>Designing maintainable Flutter architectures, integrating native Android/iOS capabilities, and building backend services that support real-world product requirements.</p></article><article class="panel"><h3>Leadership &amp; product delivery</h3><p>Leading development teams, collaborating with stakeholders, owning technical decisions and taking products from discovery through deployment and maintenance.</p></article></div></section>
+<section class="wrap section reveal" id="skills"><div class="head"><div><div class="eyebrow">02 / Skills</div><h2 class="heading">What I work with.</h2></div><p class="intro">Technologies and tools used across mobile, backend, cloud, native integrations and applied AI.</p></div>
+<div class="skills">
+<div class="panel skill"><h3>Languages &amp; frameworks</h3><div class="tags"><span class="tag">Dart</span><span class="tag">Flutter</span><span class="tag">JavaScript</span><span class="tag">TypeScript</span><span class="tag">Java</span><span class="tag">Kotlin</span><span class="tag">Swift</span><span class="tag">SQL</span><span class="tag">BLoC</span><span class="tag">GetX</span><span class="tag">Provider</span><span class="tag">Riverpod</span></div></div>
+<div class="panel skill"><h3>Backend &amp; cloud</h3><div class="tags"><span class="tag">Node.js</span><span class="tag">Supabase</span><span class="tag">Firebase</span><span class="tag">PostgreSQL</span><span class="tag">REST APIs</span><span class="tag">Edge Functions</span><span class="tag">RPC</span><span class="tag">Socket.IO</span><span class="tag">WebSockets</span><span class="tag">Airtable</span></div></div>
+<div class="panel skill"><h3>Native &amp; platform integration</h3><div class="tags"><span class="tag">MethodChannel</span><span class="tag">BLE</span><span class="tag">NFC</span><span class="tag">Printer SDKs</span><span class="tag">Google Maps</span><span class="tag">Deep Links</span><span class="tag">In-App Purchase</span><span class="tag">Stripe</span><span class="tag">PayPal</span><span class="tag">Agora</span><span class="tag">ZegoCloud</span><span class="tag">Twilio</span><span class="tag">Branch.io</span><span class="tag">Push Notifications</span></div></div>
+<div class="panel skill"><h3>AI &amp; computer vision</h3><div class="tags"><span class="tag">TensorFlow Lite</span><span class="tag">Face Recognition</span><span class="tag">Face Embeddings</span><span class="tag">Computer Vision</span><span class="tag">On-device Inference</span><span class="tag">OpenAI</span><span class="tag">Gemini</span><span class="tag">Gemma</span><span class="tag">Real-time AI Inference</span></div></div>
+</div>
+<div class="panel" style="margin-top:14px"><h3>Core proficiency</h3><div class="bars">
+<div class="barline"><span>Flutter / Dart</span><div class="track"><i style="width:96%"></i></div><span>Expert</span></div>
+<div class="barline"><span>Mobile architecture</span><div class="track"><i style="width:90%"></i></div><span>Strong</span></div>
+<div class="barline"><span>Native integration</span><div class="track"><i style="width:86%"></i></div><span>Strong</span></div>
+<div class="barline"><span>Backend / Supabase</span><div class="track"><i style="width:82%"></i></div><span>Strong</span></div>
+</div><small style="color:var(--muted)">Qualitative self-assessment; not certification or test scores.</small></div></section>
+<section class="wrap section reveal" id="experience"><div class="head"><div><div class="eyebrow">03 / Career path</div><h2 class="heading">Experience that ships.</h2></div><p class="intro">Progressing from hands-on Flutter development to technical leadership and mobile architecture.</p></div>
+<div class="timeline">
+<div class="job"><h3>Senior Flutter Engineer · Team Lead · Mobile Architect</h3><div class="date">iTechnolabs · December 2022 — Present</div><ul><li>Lead and mentor Flutter development teams across multiple client projects.</li><li>Design scalable architectures for mobile, web and desktop applications.</li><li>Conduct technical discovery, sprint planning and architecture reviews with international stakeholders.</li><li>Establish Git workflows, coding standards and engineering documentation.</li><li>Develop supporting backend services and administration portals using Node.js and cloud technologies.</li></ul>
+<div class="recognition" aria-label="Five-time Employee of the Month at iTechnolabs"><span class="recognition-icon" aria-hidden="true">★</span><span><strong>5× Employee of the Month</strong><small>Recognised five times at iTechnolabs</small></span></div>
+</div>
+<div class="job"><h3>Flutter Developer</h3><div class="date">RV Technologies · August 2021 — November 2022</div><ul><li>Developed and maintained production-grade Flutter applications.</li><li>Integrated REST APIs, Firebase services, maps and real-time synchronization.</li><li>Optimized application performance and improved user experience across platforms.</li></ul></div>
+</div></section>
+
+<section class="wrap section reveal" id="projects">
+<div class="head">
+  <div><div class="eyebrow">04 / SELECTED WORK</div><h2 class="heading">Five products. Real-world impact.</h2></div>
+  <p class="intro">A focused selection of products I've helped design, engineer and deliver — from education and community platforms to SaaS and on-device AI.</p>
+</div>
+<div class="showcase-intro"><span class="showcase-intro-mark">SK<span>.</span></span><p>Each project represents a different engineering challenge, with an emphasis on product thinking, maintainable architecture and meaningful user experiences.</p><span class="showcase-total">05 SELECTED PROJECTS</span></div>
+<div class="showcase-grid">
+<article class="showcase-card school" data-project="1">
+      <div class="showcase-visual">
+        <div class="showcase-visual-inner"><div class="school-logo"><img src="assets/images/projects/web-school-manager.webp" alt="Web School Manager app icon"><div><b>WEB SCHOOL</b><strong>MANAGER</strong><small>EDUCATION MANAGEMENT PLATFORM</small></div></div><div class="school-orbit"></div><div class="visual-caption">CONNECTED SCHOOL ECOSYSTEM</div></div>
+        <span class="showcase-index">01 / 05</span>
+      </div>
+      <div class="showcase-content">
+        <div class="showcase-meta"><span>EDUCATION · SCHOOL MANAGEMENT</span><span>SELECTED PROJECT</span></div>
+        <h3>Web School Manager</h3>
+        <div class="project-downloads"><strong>1 Lac+</strong><span>downloads</span></div>
+        <p>A multi-role school management platform connecting administrators, teachers, students and parents through academic and operational workflows, including attendance, homework, fee management, communication and transport-related features.</p>
+        <div class="case-study"><div><small>PRODUCT CHALLENGE</small><p>Support distinct school roles and daily workflows in one accessible platform.</p></div><div><small>ENGINEERING FOCUS</small><p>Cross-platform app development, role-based experiences and service integrations.</p></div></div><div class="showcase-role"><span>MY CONTRIBUTION</span><strong>Flutter Developer · Cross-platform app development</strong></div>
+        <div class="showcase-tags"><span>Flutter</span><span>Firebase</span><span>Socket.IO</span><span>Push Notifications</span><span>Google Maps</span></div>
+        <div class="store-actions"><a class="btn main" href="https://webschoolmanager.com/" target="_blank" rel="noreferrer">Website ↗</a><a class="btn " href="https://play.google.com/store/apps/details?id=com.AkaalWebSoft.WebSchoolManager" target="_blank" rel="noreferrer">Google Play ↗</a><a class="btn " href="https://apps.apple.com/in/app/web-school-manager/id1361926412" target="_blank" rel="noreferrer">App Store ↗</a></div>
+      </div>
+    </article><article class="showcase-card malla" data-project="2">
+      <div class="showcase-visual">
+        <div class="showcase-visual-inner"><div class="malla-logo"><img src="assets/images/projects/malla.webp" alt="Malla app icon"></div><div class="malla-type"><b>MALLA</b><small>THE MALLORCA APP</small></div><div class="malla-rings"></div><div class="visual-caption">DATING · MATCHMAKING · SUBSCRIPTIONS</div></div>
+        <span class="showcase-index">02 / 05</span>
+      </div>
+      <div class="showcase-content">
+        <div class="showcase-meta"><span>COMMUNITY · LIFESTYLE</span><span>SELECTED PROJECT</span></div>
+        <h3>Malla — The Mallorca App</h3>
+        <div class="project-downloads"><strong>40K+</strong><span>downloads</span></div>
+        <p>An iOS and Android dating and matchmaking platform. I contributed to the Flutter application and backend engineering, including PostgreSQL database architecture, Supabase RPC and Edge Functions, and in-app subscription integration with RevenueCat.</p>
+        <div class="case-study"><div><small>PRODUCT CHALLENGE</small><p>Deliver a matchmaking experience with a maintainable data and subscription foundation.</p></div><div><small>ENGINEERING FOCUS</small><p>PostgreSQL schema design, Supabase RPC and Edge Functions, and RevenueCat subscriptions.</p></div></div><div class="showcase-role"><span>MY CONTRIBUTION</span><strong>Senior Flutter Developer · Backend Engineer</strong></div>
+        <div class="showcase-tags"><span>Flutter</span><span>Supabase</span><span>PostgreSQL</span><span>RevenueCat</span><span>GetX</span></div>
+        <div class="store-actions">
+          <a class="btn main" href="https://play.google.com/store/apps/details?id=com.lukas.mallorcaMatch&hl=en_IN" target="_blank" rel="noreferrer">Google Play ↗</a>
+          <a class="btn" href="https://apps.apple.com/in/app/malla-the-mallorca-app/id6758505856" target="_blank" rel="noreferrer">App Store ↗</a>
+        </div>
+      </div>
+    </article><article class="showcase-card perked" data-project="3">
+      <div class="showcase-visual">
+        <div class="showcase-visual-inner"><div class="perked-logo"><img src="assets/images/projects/get-perked.webp" alt="Get Perked app icon"></div><div class="perked-type"><b>GET PERKED</b><small>YOUR COFFEE, YOUR WAY</small></div><div class="perked-beans"><i></i><i></i><i></i></div><div class="visual-caption">COFFEE SUBSCRIPTION EXPERIENCE</div></div>
+        <span class="showcase-index">03 / 05</span>
+      </div>
+      <div class="showcase-content">
+        <div class="showcase-meta"><span>COFFEE · SUBSCRIPTION MARKETPLACE</span><span>SELECTED PROJECT</span></div>
+        <h3>Get Perked</h3>
+        <div class="project-downloads"><strong>1K+</strong><span>downloads</span></div>
+        <p>A subscription-based coffee platform with customer and vendor experiences, recurring plans, vendor profiles and coffee redemption across participating vendors.</p>
+        <div class="case-study"><div><small>PRODUCT CHALLENGE</small><p>Connect coffee subscribers with participating vendors through recurring plans.</p></div><div><small>ENGINEERING FOCUS</small><p>Customer and vendor app flows, subscription plans and payment integrations.</p></div></div><div class="showcase-role"><span>MY CONTRIBUTION</span><strong>Flutter application development</strong></div>
+        <div class="showcase-tags"><span>Flutter</span><span>Stripe</span><span>Apple Pay</span><span>Google Pay</span></div>
+        <div class="store-actions">
+          <a class="btn main" href="https://play.google.com/store/apps/details?id=com.perked.customer.perked_customer&hl=en_IN" target="_blank" rel="noreferrer">Customer Android ↗</a>
+          <a class="btn" href="https://play.google.com/store/apps/details?id=com.perked.vendor.perked_vendor&hl=en_IN" target="_blank" rel="noreferrer">Vendor Android ↗</a>
+          <a class="btn" href="https://apps.apple.com/in/app/get-perked-app/id6758928605" target="_blank" rel="noreferrer">iOS App ↗</a>
+        </div>
+        
+      </div>
+    </article><article class="showcase-card activity" data-project="4">
+      <div class="showcase-visual">
+        <div class="showcase-visual-inner"><div class="activity-ui"><div class="activity-top"><span>ACTIVITY OVERVIEW</span><i>● LIVE</i></div><div class="activity-score"><strong>86<span>/100</span></strong><small>PRODUCTIVITY SCORE</small></div><div class="activity-bars"><i style="height:48%"></i><i style="height:70%"></i><i style="height:55%"></i><i style="height:92%"></i><i style="height:64%"></i><i style="height:82%"></i><i style="height:45%"></i><i style="height:76%"></i><i style="height:58%"></i><i style="height:96%"></i><i style="height:67%"></i><i style="height:84%"></i></div><div class="activity-legend"><span>ACTIVE TIME</span><span>IDLE TIME</span></div></div><div class="visual-caption">ILLUSTRATIVE UI · WORKFORCE ANALYTICS</div></div>
+        <span class="showcase-index">04 / 05</span>
+      </div>
+      <div class="showcase-content">
+        <div class="showcase-meta"><span>WORKFORCE ANALYTICS · SAAS</span><span>SELECTED PROJECT</span></div>
+        <h3>Activity Tracker</h3>
+        
+        <p>A workforce analytics platform designed, launched and maintained to monitor productivity and reporting for 200+ employees. It includes desktop monitoring for Windows, macOS and Linux, active-window tracking, idle-time detection, reporting and an administration dashboard.</p>
+        <div class="case-study"><div><small>PRODUCT CHALLENGE</small><p>Provide activity and productivity visibility across desktop operating systems.</p></div><div><small>ENGINEERING FOCUS</small><p>Desktop monitoring clients, real-time data workflows, reporting and product lifecycle ownership.</p></div></div><div class="impact-chip"><strong>200+</strong><span>employees monitored across business domains</span></div><div class="showcase-role"><span>MY CONTRIBUTION</span><strong>Product Owner · Lead Full-Stack Architect</strong></div>
+        <div class="showcase-tags"><span>Flutter Desktop/Web</span><span>Node.js</span><span>Supabase</span><span>Firebase</span><span>Socket.IO</span></div>
+        <div class="store-actions"><a class="btn main" href="https://activity-tracker-india.web.app/" target="_blank" rel="noreferrer">Live product ↗</a></div>
+      </div>
+    </article><article class="showcase-card face" data-project="5">
+      <div class="showcase-visual">
+        <div class="showcase-visual-inner"><div class="face-ui"><div class="face-scan"><div class="face-outline"><i></i><b></b><em></em></div><span class="scan-line"></span><span class="scan-corner tl"></span><span class="scan-corner tr"></span><span class="scan-corner bl"></span><span class="scan-corner br"></span></div><div class="face-result"><i>✓</i><span>FACE MATCHED</span><small>ATTENDANCE VERIFIED</small></div></div><div class="visual-caption">ILLUSTRATIVE UI · ON-DEVICE COMPUTER VISION</div></div>
+        <span class="showcase-index">05 / 05</span>
+      </div>
+      <div class="showcase-content">
+        <div class="showcase-meta"><span>AI · COMPUTER VISION</span><span>SELECTED PROJECT</span></div>
+        <h3>Face Recognition Attendance</h3>
+        
+        <p>An attendance solution using on-device face recognition and facial embeddings, designed for fast verification and offline-capable attendance workflows.</p>
+        <div class="case-study"><div><small>PRODUCT CHALLENGE</small><p>Enable attendance verification using local face recognition without constant network access.</p></div><div><small>ENGINEERING FOCUS</small><p>TensorFlow Lite recognition pipeline, facial embeddings, matching and offline-capable inference.</p></div></div><div class="showcase-role"><span>MY CONTRIBUTION</span><strong>Product Owner · AI Engineer</strong></div>
+        <div class="showcase-tags"><span>Flutter</span><span>TensorFlow Lite</span><span>Computer Vision</span><span>Firebase</span><span>Node.js</span></div>
+        
+      </div>
+    </article>
+</div>
+</section>
+<section class="wrap section reveal" id="opensource"><div class="head"><div><div class="eyebrow">05 / Open source</div><h2 class="heading">Packages I've created.</h2></div><p class="intro">Building reusable tools for the Flutter community and sharing practical native and speech capabilities.</p></div>
+<div class="opensource">
+<article class="panel package"><div class="package-head"><div class="pkg-icon">▤</div><div><h3>bixolon_printer</h3><small style="color:var(--muted)">Flutter plugin · Native printing</small></div></div><p>Flutter package enabling integration with Bixolon thermal printers through native Android and iOS SDKs using platform channels.</p><div class="tags"><span class="tag">Flutter</span><span class="tag">Kotlin</span><span class="tag">Swift</span><span class="tag">Platform Channels</span></div><a href="https://pub.dev/packages/bixolon_printer" rel="noreferrer" target="_blank">View on pub.dev ↗</a></article>
+<article class="panel package"><div class="package-head"><div class="pkg-icon">〰</div><div><h3>stt_unlimited</h3><small style="color:var(--muted)">Flutter package · Speech recognition</small></div></div><p>Flutter speech-to-text package created to support extended, continuous speech recognition workflows. Explore the package documentation for supported platforms, engines and configuration.</p><div class="tags"><span class="tag">Flutter</span><span class="tag">Speech-to-text</span><span class="tag">On-device</span></div><a href="https://pub.dev/packages/stt_unlimited" rel="noreferrer" target="_blank">View on pub.dev ↗</a></article>
+</div></section>
+<section class="wrap section reveal" id="languages"><div class="head"><div><div class="eyebrow">06 / Languages</div><h2 class="heading">Communication across teams.</h2></div><p class="intro">Languages listed in my resume.</p></div><div class="language-grid"><div class="panel"><strong>English</strong><span>Professional proficiency</span></div><div class="panel"><strong>Hindi</strong><span>Native</span></div><div class="panel"><strong>Punjabi</strong><span>Native</span></div></div></section>
+<section class="wrap section reveal" id="education"><div class="head"><div><div class="eyebrow">07 / Education</div><h2 class="heading">Academic background.</h2></div></div>
+<div class="education"><article class="panel edu"><h3>Master of Computer Applications (MCA)</h3><p>Chandigarh Group of Colleges, PTU · 2022</p></article><article class="panel edu"><h3>Bachelor of Computer Applications (BCA)</h3><p>Chandigarh Group of Colleges, PTU · 2020</p></article></div></section>
+<section class="wrap section reveal" id="contact"><div class="contact"><div class="eyebrow">08 / Contact</div><h2>Let's build something meaningful.</h2><p>Have an opportunity, a product idea or a challenging engineering problem? I'd be happy to connect.</p><div class="actions"><a class="btn main" href="mailto:sandeeptk466@gmail.com">sandeeptk466@gmail.com ↗</a><a class="btn" href="https://www.linkedin.com/in/sandeep-kumar-a332961a6" rel="noreferrer" target="_blank">LinkedIn ↗</a><a class="btn" href="https://github.com/Sandeep-Kumar-Thakur" rel="noreferrer" target="_blank">GitHub ↗</a><a class="btn" href="tel:+918288814320">+91 8288814320</a></div></div></section>
+</main>
+<footer><div class="wrap"><span>© <span id="year"></span> Sandeep Kumar. Built with curiosity.</span><span>Flutter · Mobile Architecture · AI · Product Engineering</span></div></footer>
+<script>
+const skills=['Flutter','Dart','Kotlin','Swift','Java','TypeScript','BLoC','GetX','Riverpod','Supabase','Firebase','Node.js','PostgreSQL','TensorFlow Lite','Computer Vision','BLE','NFC','Platform Channels','REST APIs','OpenAI','Gemini','Gemma'];
+document.getElementById('ticker').innerHTML=[...skills,...skills].map(x=>`<span>${x}</span>`).join('');
+document.getElementById('year').textContent=new Date().getFullYear();
+const menuButton=document.getElementById('menu-toggle'),mobileMenu=document.getElementById('mobile-menu');
+if(menuButton&&mobileMenu){
+ const closeMenu=()=>{menuButton.setAttribute('aria-expanded','false');menuButton.setAttribute('aria-label','Open navigation menu');mobileMenu.hidden=true;};
+ menuButton.addEventListener('click',()=>{const open=menuButton.getAttribute('aria-expanded')!=='true';menuButton.setAttribute('aria-expanded',String(open));menuButton.setAttribute('aria-label',open?'Close navigation menu':'Open navigation menu');mobileMenu.hidden=!open;});
+ mobileMenu.querySelectorAll('a').forEach(a=>a.addEventListener('click',closeMenu));
+ document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu();});
+ window.addEventListener('resize',()=>{if(window.innerWidth>800)closeMenu();});
+}
+
+const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(x=>io.observe(x));
+
+
+// Context-aware cursor: interactive controls, project cards, and text areas each feel different.
+(() => {
+  if (!window.matchMedia('(pointer: fine)').matches ||
+      window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const dot = document.getElementById('cursor-dot');
+  const ring = document.getElementById('cursor-ring');
+  let x = innerWidth / 2, y = innerHeight / 2, rx = x, ry = y;
+  document.body.classList.add('cursor-ready');
+  window.addEventListener('pointermove', e => {
+    x = e.clientX; y = e.clientY;
+    dot.style.left = x + 'px'; dot.style.top = y + 'px';
+  }, { passive: true });
+  const animate = () => {
+    rx += (x - rx) * .18; ry += (y - ry) * .18;
+    ring.style.left = rx + 'px'; ring.style.top = ry + 'px';
+    requestAnimationFrame(animate);
+  };
+  animate();
+  document.addEventListener('pointerover', e => {
+    const target = e.target.closest('a, button, .project, .package, .showcase-card, .stat, .skill, h1, h2, h3, p');
+    document.body.classList.remove('cursor-hover','cursor-card','cursor-text','cursor-cta');
+    if (!target) return;
+    if (target.closest('.project, .package, .showcase-card')) document.body.classList.add('cursor-card');
+    else if (target.closest('.btn, .pill, button')) document.body.classList.add('cursor-cta');
+    else if (target.matches('h1, h2, h3, p')) document.body.classList.add('cursor-text');
+    else document.body.classList.add('cursor-hover');
+  });
+  document.addEventListener('pointerout', e => {
+    if (e.relatedTarget && e.relatedTarget.closest('a, button, .project, .package, .showcase-card, .stat, .skill, h1, h2, h3, p')) return;
+    document.body.classList.remove('cursor-hover','cursor-card','cursor-text','cursor-cta');
+  });
+})();
+
+
+// Lightweight intro preloader; never traps users if the page takes longer to load.
+(() => {
+  const loader = document.getElementById('preloader');
+  const finish = () => { if (loader) loader.classList.add('done'); };
+  if (document.readyState === 'complete') finish();
+  else window.addEventListener('load', finish, { once: true });
+  window.setTimeout(finish, 1800);
+})();
+
+// Magnetic buttons/cards: small pointer-based movement with a soft return.
+(() => {
+  if (!window.matchMedia('(pointer:fine)').matches ||
+      window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const items = document.querySelectorAll('.btn, .pill, .project, .package, .showcase-card');
+  items.forEach(el => {
+    el.addEventListener('pointermove', e => {
+      const r = el.getBoundingClientRect();
+      const dx = (e.clientX - (r.left + r.width / 2)) / r.width;
+      const dy = (e.clientY - (r.top + r.height / 2)) / r.height;
+      const strength = el.matches('.project, .package, .showcase-card') ? 5 : 8;
+      el.style.transform = `translate(${dx * strength}px, ${dy * strength}px)`;
+      el.classList.add('magnetic-active');
+    });
+    el.addEventListener('pointerleave', () => {
+      el.style.transform = '';
+      el.classList.remove('magnetic-active');
+    });
+  });
+})();
+
+// Stagger children into view as their section enters the viewport.
+(() => {
+  const groups = document.querySelectorAll('.stats, .about-grid, .skills, .projects, .opensource, .education');
+  groups.forEach(group => {
+    [...group.children].forEach((child, index) => {
+      child.classList.add('reveal-child');
+      child.style.transitionDelay = `${Math.min(index * 85, 425)}ms`;
+    });
+  });
+  const staggerObserver = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.querySelectorAll('.reveal-child').forEach(child => child.classList.add('in-view'));
+        staggerObserver.unobserve(entry.target);
+      }
+    });
+  }, { threshold: .12 });
+  groups.forEach(group => staggerObserver.observe(group));
+})();
+
+</script>
+</body></html>
